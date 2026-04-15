@@ -424,6 +424,129 @@ body {
 }
 
 /* ============================================
+   Credentials Section
+   ============================================ */
+.credentials {
+    background-color: var(--color-bg-secondary);
+}
+
+.credentials-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 48px;
+}
+
+.credential-group-title {
+    font-size: 1.1rem;
+    font-weight: 600;
+    color: var(--color-primary);
+    margin-bottom: 24px;
+    padding-bottom: 12px;
+    border-bottom: 1px solid var(--color-border);
+}
+
+.credential-list {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+}
+
+.credential-card {
+    display: flex;
+    align-items: flex-start;
+    gap: 16px;
+    background: var(--color-card);
+    border: 1px solid var(--color-border);
+    border-radius: 12px;
+    padding: 20px;
+    transition: var(--transition);
+}
+
+.credential-card:hover {
+    transform: translateY(-3px);
+    box-shadow: var(--shadow-lg);
+    border-color: var(--color-primary);
+}
+
+.credential-icon {
+    font-size: 1.5rem;
+    flex-shrink: 0;
+    margin-top: 2px;
+}
+
+.credential-body {
+    flex: 1;
+}
+
+.credential-title {
+    font-size: 1rem;
+    font-weight: 600;
+    color: var(--color-text);
+    margin-bottom: 4px;
+}
+
+.credential-institution {
+    font-size: 0.875rem;
+    color: var(--color-text-muted);
+    margin-bottom: 10px;
+}
+
+.credential-badge {
+    display: inline-block;
+    font-size: 0.75rem;
+    font-weight: 500;
+    color: var(--color-primary);
+    background: rgba(99, 102, 241, 0.1);
+    padding: 3px 10px;
+    border-radius: 20px;
+}
+
+.credential-badge--progress {
+    color: #f59e0b;
+    background: rgba(245, 158, 11, 0.1);
+}
+
+.credential-tags {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+}
+
+.credential-tag {
+    font-size: 0.75rem;
+    font-weight: 500;
+    color: var(--color-primary);
+    background: rgba(99, 102, 241, 0.1);
+    padding: 3px 10px;
+    border-radius: 20px;
+}
+
+/* ============================================
+   Transcript Section
+   ============================================ */
+.transcript-content {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 24px;
+}
+
+.transcript-pdf-wrapper {
+    width: 700px;
+    height: 900px;
+    border: 1px solid var(--color-border);
+    border-radius: 8px;
+    overflow: hidden;
+    flex-shrink: 0;
+}
+
+.transcript-embedded {
+    width: 100%;
+    height: 100%;
+    border: none;
+}
+
+/* ============================================
    Contact Section
    ============================================ */
 .resume {
@@ -554,6 +677,16 @@ body {
 
     .about-image {
         order: -1;
+    }
+
+    .credentials-grid {
+        grid-template-columns: 1fr;
+        gap: 32px;
+    }
+
+    .transcript-pdf-wrapper {
+        width: 100%;
+        height: 600px;
     }
 
     .resume-container {
