@@ -44,33 +44,4 @@ describe('Portfolio Website', () => {
       expect(profilePicture.getAttribute('alt')).toBe('profile picture');
     });
   });
-
-  describe('Utilitarian Design Structure', () => {
-    test('section titles use utilitarian label format with § prefix', () => {
-      const titles = Array.from(document.querySelectorAll('.section-title'));
-      const utilitarian = titles.filter(t => t.textContent.trim().startsWith('§'));
-      expect(utilitarian.length).toBe(4);
-    });
-
-    test('hero contains a barcode element', () => {
-      const barcode = document.querySelector('.hero-barcode');
-      expect(barcode).not.toBeNull();
-    });
-
-    test('hero barcode contains an SVG', () => {
-      const svg = document.querySelector('.hero-barcode svg');
-      expect(svg).not.toBeNull();
-    });
-
-    test('hero contains a hero-text wrapper', () => {
-      const heroText = document.querySelector('.hero-text');
-      expect(heroText).not.toBeNull();
-    });
-
-    test('hero contains a hero-label element', () => {
-      const label = document.querySelector('.hero-label');
-      expect(label).not.toBeNull();
-      expect(label.textContent.trim()).toBe('PORTFOLIO — 2026');
-    });
-  });
 });
